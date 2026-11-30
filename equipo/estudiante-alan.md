@@ -4,4 +4,4 @@ Markdown
 ## Rol: Desarrollador / Especialista en Testing
 ## Habilidades Principales: Git, Python, HTML/CSS
 ## Contribución al Proyecto: Módulo de perfil y herramientas
-
+## GitHub: @darkaland33
